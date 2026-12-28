@@ -1,0 +1,5 @@
+
+function pokazWiadomosc() {
+  document.getElementById("wiadomosc").textContent =
+    "Paulinko, jesteś dla mnie wyjątkowa! ♡";
+}
