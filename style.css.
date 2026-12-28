@@ -1,0 +1,38 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff5ef, #f8dfe3);
+  color: #754752;
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 20px;
+}
+
+button {
+  background: #d98e9b;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 16px 28px;
+  font-size: 17px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #bd7180;
+}
